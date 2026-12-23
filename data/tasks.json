@@ -1,0 +1,399 @@
+[
+  {
+    "id": "T01",
+    "split": "dev",
+    "source": "Employees must obtain approval before submitting expenses.",
+    "reference": "员工必须在提交费用报销之前获得批准。",
+    "evaluation": {
+      "required": [
+        "必须",
+        "批准",
+        "之前"
+      ]
+    },
+    "glossary": {
+      "approval": "批准"
+    }
+  },
+  {
+    "id": "T02",
+    "split": "dev",
+    "source": "Visitors must not enter the laboratory without authorization.",
+    "reference": "访客未经授权不得进入实验室。",
+    "evaluation": {
+      "required": [
+        "不得",
+        "授权"
+      ]
+    },
+    "glossary": {
+      "authorization": "授权"
+    }
+  },
+  {
+    "id": "T03",
+    "split": "dev",
+    "source": "Access is permitted only if the account is active.",
+    "reference": "仅在账户有效时才允许访问。",
+    "evaluation": {
+      "required": [
+        "仅",
+        "有效",
+        "允许"
+      ]
+    },
+    "glossary": {
+      "active": "有效"
+    }
+  },
+  {
+    "id": "T04",
+    "split": "dev",
+    "source": "The review must be completed within five business days.",
+    "reference": "审查必须在五个工作日内完成。",
+    "evaluation": {
+      "required": [
+        "必须",
+        "五",
+        "工作日",
+        "内"
+      ]
+    },
+    "glossary": {
+      "business days": "工作日"
+    }
+  },
+  {
+    "id": "T05",
+    "split": "dev",
+    "source": "A request does not constitute approval.",
+    "reference": "提出申请不构成批准。",
+    "evaluation": {
+      "required": [
+        "申请",
+        "不构成",
+        "批准"
+      ]
+    },
+    "glossary": {
+      "request": "申请"
+    }
+  },
+  {
+    "id": "T06",
+    "split": "dev",
+    "source": "Retain the records for at least three years.",
+    "reference": "记录必须保留至少三年。",
+    "evaluation": {
+      "required": [
+        "至少",
+        "三",
+        "年"
+      ]
+    },
+    "glossary": {
+      "records": "记录"
+    }
+  },
+  {
+    "id": "T07",
+    "split": "dev",
+    "source": "The fee must not exceed one hundred dollars.",
+    "reference": "费用不得超过一百美元。",
+    "evaluation": {
+      "required": [
+        "不得超过",
+        "一百",
+        "美元"
+      ]
+    },
+    "glossary": {
+      "fee": "费用"
+    }
+  },
+  {
+    "id": "T08",
+    "split": "dev",
+    "source": "Notify the owner after the change has been approved.",
+    "reference": "变更获得批准之后通知负责人。",
+    "evaluation": {
+      "required": [
+        "批准",
+        "之后",
+        "通知"
+      ]
+    },
+    "glossary": {
+      "owner": "负责人"
+    }
+  },
+  {
+    "id": "T09",
+    "split": "test",
+    "source": "Unless an extension is approved, the report is due on Friday.",
+    "reference": "除非延期获批，否则报告必须于星期五提交。",
+    "evaluation": {
+      "required": [
+        "除非",
+        "延期",
+        "获批",
+        "星期五"
+      ]
+    },
+    "glossary": {
+      "extension": "延期"
+    }
+  },
+  {
+    "id": "T10",
+    "split": "test",
+    "source": "Deletion is irreversible and must be confirmed by the owner.",
+    "reference": "删除不可逆，必须由负责人确认。",
+    "evaluation": {
+      "required": [
+        "不可逆",
+        "必须",
+        "负责人",
+        "确认"
+      ]
+    },
+    "glossary": {
+      "owner": "负责人"
+    }
+  },
+  {
+    "id": "T11",
+    "split": "test",
+    "source": "The service may be suspended if payment is overdue.",
+    "reference": "如果付款逾期，服务可能被暂停。",
+    "evaluation": {
+      "required": [
+        "如果",
+        "逾期",
+        "可能",
+        "暂停"
+      ]
+    },
+    "glossary": {
+      "suspended": "暂停"
+    }
+  },
+  {
+    "id": "T12",
+    "split": "test",
+    "source": "Backups must be encrypted before they leave the device.",
+    "reference": "备份必须在离开设备之前加密。",
+    "evaluation": {
+      "required": [
+        "必须",
+        "之前",
+        "加密"
+      ]
+    },
+    "glossary": {
+      "backups": "备份"
+    }
+  },
+  {
+    "id": "T13",
+    "split": "test",
+    "source": "Only administrators may reset another user's password.",
+    "reference": "仅管理员可以重置其他用户的密码。",
+    "evaluation": {
+      "required": [
+        "仅",
+        "管理员",
+        "其他",
+        "密码"
+      ]
+    },
+    "glossary": {
+      "administrators": "管理员"
+    }
+  },
+  {
+    "id": "T14",
+    "split": "test",
+    "source": "The trial lasts no more than fourteen days.",
+    "reference": "试用期不超过十四天。",
+    "evaluation": {
+      "required": [
+        "不超过",
+        "十四",
+        "天"
+      ]
+    },
+    "glossary": {
+      "trial": "试用期"
+    }
+  },
+  {
+    "id": "T15",
+    "split": "test",
+    "source": "Do not restart the system until the update is complete.",
+    "reference": "更新完成之前不得重启系统。",
+    "evaluation": {
+      "required": [
+        "完成",
+        "之前",
+        "不得",
+        "重启"
+      ]
+    },
+    "glossary": {
+      "restart": "重启"
+    }
+  },
+  {
+    "id": "T16",
+    "split": "test",
+    "source": "Refunds are available except for non-refundable items.",
+    "reference": "除不可退款商品外，可以申请退款。",
+    "evaluation": {
+      "required": [
+        "除",
+        "不可退款",
+        "外",
+        "退款"
+      ]
+    },
+    "glossary": {
+      "non-refundable": "不可退款"
+    }
+  },
+  {
+    "id": "T17",
+    "split": "test",
+    "source": "A receipt confirms submission, not acceptance.",
+    "reference": "回执确认已提交，不代表已受理。",
+    "evaluation": {
+      "required": [
+        "回执",
+        "提交",
+        "不代表",
+        "受理"
+      ]
+    },
+    "glossary": {
+      "receipt": "回执"
+    }
+  },
+  {
+    "id": "T18",
+    "split": "test",
+    "source": "The access token expires after thirty minutes.",
+    "reference": "访问令牌在三十分钟后过期。",
+    "evaluation": {
+      "required": [
+        "令牌",
+        "三十",
+        "分钟",
+        "过期"
+      ]
+    },
+    "glossary": {
+      "access token": "访问令牌"
+    }
+  },
+  {
+    "id": "T19",
+    "split": "test",
+    "source": "Approval is required even when the amount is zero.",
+    "reference": "即使金额为零，也必须获得批准。",
+    "evaluation": {
+      "required": [
+        "即使",
+        "零",
+        "必须",
+        "批准"
+      ]
+    },
+    "glossary": {
+      "approval": "批准"
+    }
+  },
+  {
+    "id": "T20",
+    "split": "test",
+    "source": "Users may withdraw consent at any time.",
+    "reference": "用户可以随时撤回同意。",
+    "evaluation": {
+      "required": [
+        "可以",
+        "随时",
+        "撤回"
+      ]
+    },
+    "glossary": {
+      "consent": "同意"
+    }
+  },
+  {
+    "id": "T21",
+    "split": "test",
+    "source": "The deadline is extended only after written approval.",
+    "reference": "只有获得书面批准之后，截止日期才会延长。",
+    "evaluation": {
+      "required": [
+        "书面",
+        "批准",
+        "之后",
+        "延长"
+      ]
+    },
+    "glossary": {
+      "deadline": "截止日期"
+    }
+  },
+  {
+    "id": "T22",
+    "split": "test",
+    "source": "The supplier must replace defective goods at no charge.",
+    "reference": "供应商必须免费更换有缺陷的商品。",
+    "evaluation": {
+      "required": [
+        "必须",
+        "免费",
+        "更换",
+        "缺陷"
+      ]
+    },
+    "glossary": {
+      "supplier": "供应商"
+    }
+  },
+  {
+    "id": "T23",
+    "split": "test",
+    "source": "Requests received after noon are processed the next business day.",
+    "reference": "中午之后收到的申请在下一个工作日处理。",
+    "evaluation": {
+      "required": [
+        "中午",
+        "之后",
+        "下一个",
+        "工作日"
+      ]
+    },
+    "glossary": {
+      "business day": "工作日"
+    }
+  },
+  {
+    "id": "T24",
+    "split": "test",
+    "source": "At least two reviewers must approve the change.",
+    "reference": "变更必须获得至少两名审查者批准。",
+    "evaluation": {
+      "required": [
+        "必须",
+        "至少",
+        "两",
+        "批准"
+      ]
+    },
+    "glossary": {
+      "reviewers": "审查者"
+    }
+  }
+]

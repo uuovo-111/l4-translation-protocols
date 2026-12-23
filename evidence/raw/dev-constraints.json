@@ -1,0 +1,53 @@
+{
+  "label": "dev-constraints",
+  "modelRequested": "deepseek-flash",
+  "modelReturned": "deepseek-flash",
+  "elapsedSeconds": 1.6353594588581473,
+  "usage": {
+    "prompt_tokens": 249,
+    "completion_tokens": 350,
+    "total_tokens": 599,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 249
+  },
+  "prompt": "Extract concise observable translation constraints (not a reasoning trace) for each sentence as {\"constraints\":[{\"id\":\"...\",\"constraints\":[\"...\"]}]}. Sentences: [{\"id\": \"T01\", \"source\": \"Employees must obtain approval before submitting expenses.\"}, {\"id\": \"T02\", \"source\": \"Visitors must not enter the laboratory without authorization.\"}, {\"id\": \"T03\", \"source\": \"Access is permitted only if the account is active.\"}, {\"id\": \"T04\", \"source\": \"The review must be completed within five business days.\"}, {\"id\": \"T05\", \"source\": \"A request does not constitute approval.\"}, {\"id\": \"T06\", \"source\": \"Retain the records for at least three years.\"}, {\"id\": \"T07\", \"source\": \"The fee must not exceed one hundred dollars.\"}, {\"id\": \"T08\", \"source\": \"Notify the owner after the change has been approved.\"}]",
+  "response": {
+    "id": "b29776e3-676c-4f0d-8435-39cd2e5232bb",
+    "object": "chat.completion",
+    "created": 1797992774,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"constraints\":[{\"id\":\"T01\",\"constraints\":[\"Preserve the obligation that employees obtain approval.\",\"Preserve the temporal order: approval before submitting expenses.\",\"Do not weaken the requirement to a recommendation.\"]},{\"id\":\"T02\",\"constraints\":[\"Preserve the prohibition on visitors entering the laboratory.\",\"Preserve the condition 'without authorization'.\",\"Do not weaken the prohibition to a caution.\"]},{\"id\":\"T03\",\"constraints\":[\"Preserve that access is permitted only under the stated condition.\",\"Preserve the condition that the account is active.\",\"Do not imply access is permitted when the account is inactive.\"]},{\"id\":\"T04\",\"constraints\":[\"Preserve the obligation that the review be completed.\",\"Preserve the deadline of five business days.\",\"Preserve 'business days' rather than calendar days.\"]},{\"id\":\"T05\",\"constraints\":[\"Preserve the negation: a request is not approval.\",\"Do not imply that a request may constitute approval.\",\"Keep the distinction between request and approval.\"]},{\"id\":\"T06\",\"constraints\":[\"Preserve the obligation to retain the records.\",\"Preserve the minimum duration of three years.\",\"Do not weaken 'at least' to an exact or shorter period.\"]},{\"id\":\"T07\",\"constraints\":[\"Preserve the prohibition that the fee exceed one hundred dollars.\",\"Preserve the amount of one hundred dollars.\",\"Do not weaken the limit to a suggestion.\"]},{\"id\":\"T08\",\"constraints\":[\"Preserve the obligation to notify the owner.\",\"Preserve the temporal order: notification after approval of the change.\",\"Do not imply notification before approval.\"]}]}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 249,
+      "completion_tokens": 350,
+      "total_tokens": 599,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 249
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+}

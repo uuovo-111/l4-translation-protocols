@@ -1,0 +1,53 @@
+{
+  "label": "test-decomposed",
+  "modelRequested": "deepseek-flash",
+  "modelReturned": "deepseek-flash",
+  "elapsedSeconds": 1.0544764590449631,
+  "usage": {
+    "prompt_tokens": 1189,
+    "completion_tokens": 288,
+    "total_tokens": 1477,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 805
+  },
+  "prompt": "Translate these policy sentences faithfully into Chinese. Preserve negation, conditions, modality, quantities, temporal order and exceptions. Return {\"items\":[{\"id\":\"...\",\"translation\":\"...\"}]}. Sentences: [{\"id\": \"T09\", \"source\": \"Unless an extension is approved, the report is due on Friday.\"}, {\"id\": \"T10\", \"source\": \"Deletion is irreversible and must be confirmed by the owner.\"}, {\"id\": \"T11\", \"source\": \"The service may be suspended if payment is overdue.\"}, {\"id\": \"T12\", \"source\": \"Backups must be encrypted before they leave the device.\"}, {\"id\": \"T13\", \"source\": \"Only administrators may reset another user's password.\"}, {\"id\": \"T14\", \"source\": \"The trial lasts no more than fourteen days.\"}, {\"id\": \"T15\", \"source\": \"Do not restart the system until the update is complete.\"}, {\"id\": \"T16\", \"source\": \"Refunds are available except for non-refundable items.\"}, {\"id\": \"T17\", \"source\": \"A receipt confirms submission, not acceptance.\"}, {\"id\": \"T18\", \"source\": \"The access token expires after thirty minutes.\"}, {\"id\": \"T19\", \"source\": \"Approval is required even when the amount is zero.\"}, {\"id\": \"T20\", \"source\": \"Users may withdraw consent at any time.\"}, {\"id\": \"T21\", \"source\": \"The deadline is extended only after written approval.\"}, {\"id\": \"T22\", \"source\": \"The supplier must replace defective goods at no charge.\"}, {\"id\": \"T23\", \"source\": \"Requests received after noon are processed the next business day.\"}, {\"id\": \"T24\", \"source\": \"At least two reviewers must approve the change.\"}]\nChecked constraints: {\"constraints\": [{\"id\": \"T09\", \"constraints\": [\"Preserve the conditional exception: extension approval is required to avoid the Friday due date.\", \"Keep the Friday deadline and the default due-date obligation.\", \"Do not turn the exception into an unconditional extension.\"]}, {\"id\": \"T10\", \"constraints\": [\"Preserve both requirements: deletion is irreversible and owner confirmation is mandatory.\", \"Keep the owner as the confirming party.\", \"Do not weaken 'must' to a suggestion.\"]}, {\"id\": \"T11\", \"constraints\": [\"Preserve the possibility of suspension, not a certainty.\", \"Keep overdue payment as the triggering condition.\", \"Keep the service as the object of suspension.\"]}, {\"id\": \"T12\", \"constraints\": [\"Preserve the mandatory encryption requirement.\", \"Keep the timing constraint: encryption must occur before the backups leave the device.\", \"Do not imply encryption after departure.\"]}, {\"id\": \"T13\", \"constraints\": [\"Preserve the restriction to administrators only.\", \"Keep the object as another user's password.\", \"Do not imply that administrators may reset their own password under this sentence.\"]}, {\"id\": \"T14\", \"constraints\": [\"Preserve the maximum duration of fourteen days.\", \"Do not imply a minimum duration.\", \"Keep the trial as the subject.\"]}, {\"id\": \"T15\", \"constraints\": [\"Preserve the prohibition on restarting.\", \"Keep the condition that the update must be complete before restarting.\", \"Do not weaken the prohibition to advice.\"]}, {\"id\": \"T16\", \"constraints\": [\"Preserve the general availability of refunds.\", \"Keep the exception for non-refundable items.\", \"Do not imply that non-refundable items are refundable.\"]}, {\"id\": \"T17\", \"constraints\": [\"Preserve the distinction between confirmation of submission and confirmation of acceptance.\", \"Do not imply that a receipt confirms acceptance.\", \"Keep the receipt as the confirming item.\"]}, {\"id\": \"T18\", \"constraints\": [\"Preserve the thirty-minute expiration period.\", \"Keep the access token as the subject.\", \"Do not imply expiration before thirty minutes.\"]}, {\"id\": \"T19\", \"constraints\": [\"Preserve the mandatory approval requirement.\", \"Keep the zero-amount case as included, not exempt.\", \"Do not imply that approval is unnecessary when the amount is zero.\"]}, {\"id\": \"T20\", \"constraints\": [\"Preserve users' permission to withdraw consent.\", \"Keep 'at any time' as an unrestricted timing condition.\", \"Do not imply that withdrawal requires approval or notice.\"]}, {\"id\": \"T21\", \"constraints\": [\"Preserve that the deadline is extended only after written approval.\", \"Keep written approval as a necessary condition.\", \"Do not imply that written approval alone guarantees extension or that oral approval suffices.\"]}, {\"id\": \"T22\", \"constraints\": [\"Preserve the supplier's obligation to replace defective goods.\", \"Keep 'at no charge' as a condition of the replacement.\", \"Do not weaken 'must' to an option.\"]}, {\"id\": \"T23\", \"constraints\": [\"Preserve the noon cutoff for requests.\", \"Keep next-business-day processing for requests received after noon.\", \"Do not imply same-day processing for late requests.\"]}, {\"id\": \"T24\", \"constraints\": [\"Preserve the minimum of two reviewers.\", \"Keep approval by the reviewers as mandatory for the change.\", \"Do not imply that one reviewer is sufficient.\"]}]}",
+  "response": {
+    "id": "4db3718e-bb35-4886-bc32-51234899b058",
+    "object": "chat.completion",
+    "created": 1797992786,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"items\":[{\"id\":\"T09\",\"translation\":\"除非获得延期批准，否则报告应在周五到期提交。\"},{\"id\":\"T10\",\"translation\":\"删除不可撤销，且必须由所有者确认。\"},{\"id\":\"T11\",\"translation\":\"如果付款逾期，服务可能会被暂停。\"},{\"id\":\"T12\",\"translation\":\"备份在离开设备之前必须加密。\"},{\"id\":\"T13\",\"translation\":\"只有管理员可以重置其他用户的密码。\"},{\"id\":\"T14\",\"translation\":\"试用期最长不超过十四天。\"},{\"id\":\"T15\",\"translation\":\"在更新完成之前，不得重启系统。\"},{\"id\":\"T16\",\"translation\":\"除不可退款物品外，均可退款。\"},{\"id\":\"T17\",\"translation\":\"收据确认的是提交，而非受理。\"},{\"id\":\"T18\",\"translation\":\"访问令牌在三十分钟后过期。\"},{\"id\":\"T19\",\"translation\":\"即使金额为零，也必须获得批准。\"},{\"id\":\"T20\",\"translation\":\"用户可以随时撤回同意。\"},{\"id\":\"T21\",\"translation\":\"只有在获得书面批准后，截止期限才会延长。\"},{\"id\":\"T22\",\"translation\":\"供应商必须免费更换有缺陷的货物。\"},{\"id\":\"T23\",\"translation\":\"中午之后收到的请求将在下一个工作日处理。\"},{\"id\":\"T24\",\"translation\":\"至少需要两名审核人批准该变更。\"}]}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1189,
+      "completion_tokens": 288,
+      "total_tokens": 1477,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 805
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "G-T01",
+    "term": "approval",
+    "translation": "批准"
+  },
+  {
+    "id": "G-T02",
+    "term": "authorization",
+    "translation": "授权"
+  },
+  {
+    "id": "G-T03",
+    "term": "active",
+    "translation": "有效"
+  },
+  {
+    "id": "G-T04",
+    "term": "business days",
+    "translation": "工作日"
+  },
+  {
+    "id": "G-T05",
+    "term": "request",
+    "translation": "申请"
+  },
+  {
+    "id": "G-T06",
+    "term": "records",
+    "translation": "记录"
+  },
+  {
+    "id": "G-T07",
+    "term": "fee",
+    "translation": "费用"
+  },
+  {
+    "id": "G-T08",
+    "term": "owner",
+    "translation": "负责人"
+  },
+  {
+    "id": "G-T09",
+    "term": "extension",
+    "translation": "延期"
+  },
+  {
+    "id": "G-T10",
+    "term": "owner",
+    "translation": "负责人"
+  },
+  {
+    "id": "G-T11",
+    "term": "suspended",
+    "translation": "暂停"
+  },
+  {
+    "id": "G-T12",
+    "term": "backups",
+    "translation": "备份"
+  },
+  {
+    "id": "G-T13",
+    "term": "administrators",
+    "translation": "管理员"
+  },
+  {
+    "id": "G-T14",
+    "term": "trial",
+    "translation": "试用期"
+  },
+  {
+    "id": "G-T15",
+    "term": "restart",
+    "translation": "重启"
+  },
+  {
+    "id": "G-T16",
+    "term": "non-refundable",
+    "translation": "不可退款"
+  },
+  {
+    "id": "G-T17",
+    "term": "receipt",
+    "translation": "回执"
+  },
+  {
+    "id": "G-T18",
+    "term": "access token",
+    "translation": "访问令牌"
+  },
+  {
+    "id": "G-T19",
+    "term": "approval",
+    "translation": "批准"
+  },
+  {
+    "id": "G-T20",
+    "term": "consent",
+    "translation": "同意"
+  },
+  {
+    "id": "G-T21",
+    "term": "deadline",
+    "translation": "截止日期"
+  },
+  {
+    "id": "G-T22",
+    "term": "supplier",
+    "translation": "供应商"
+  },
+  {
+    "id": "G-T23",
+    "term": "business day",
+    "translation": "工作日"
+  },
+  {
+    "id": "G-T24",
+    "term": "reviewers",
+    "translation": "审查者"
+  }
+]

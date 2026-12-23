@@ -1,0 +1,1419 @@
+[
+  {
+    "split": "dev",
+    "protocol": "direct",
+    "id": "T01",
+    "translation": "员工在提交费用之前必须获得批准。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "direct",
+    "id": "T02",
+    "translation": "访客未经授权不得进入实验室。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "direct",
+    "id": "T03",
+    "translation": "仅当账户处于活跃状态时才允许访问。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "有效"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "direct",
+    "id": "T04",
+    "translation": "审核必须在五个工作日内完成。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "direct",
+    "id": "T05",
+    "translation": "提出请求并不构成批准。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "申请"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "direct",
+    "id": "T06",
+    "translation": "记录必须至少保留三年。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "direct",
+    "id": "T07",
+    "translation": "费用不得超过一百美元。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "direct",
+    "id": "T08",
+    "translation": "变更获得批准后，通知所有者。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "decomposed",
+    "id": "T01",
+    "translation": "员工在提交费用之前必须获得批准。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "decomposed",
+    "id": "T02",
+    "translation": "访客未经授权不得进入实验室。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "decomposed",
+    "id": "T03",
+    "translation": "仅当账户处于活跃状态时才允许访问。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "有效"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "decomposed",
+    "id": "T04",
+    "translation": "审核必须在五个工作日内完成。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "decomposed",
+    "id": "T05",
+    "translation": "提出请求并不构成批准。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "申请"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "decomposed",
+    "id": "T06",
+    "translation": "记录必须至少保留三年。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "decomposed",
+    "id": "T07",
+    "translation": "费用不得超过一百美元。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "decomposed",
+    "id": "T08",
+    "translation": "变更获得批准后，必须通知所有者。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "majority",
+    "id": "T01",
+    "translation": "员工在提交费用之前必须获得批准。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "majority",
+    "id": "T02",
+    "translation": "访客未经授权不得进入实验室。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "majority",
+    "id": "T03",
+    "translation": "仅当账户处于有效状态时才允许访问。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "majority",
+    "id": "T04",
+    "translation": "审核必须在五个工作日内完成。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "majority",
+    "id": "T05",
+    "translation": "提出请求不构成批准。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "申请"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "dev",
+    "protocol": "majority",
+    "id": "T06",
+    "translation": "记录必须至少保留三年。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "majority",
+    "id": "T07",
+    "translation": "费用不得超过一百美元。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "majority",
+    "id": "T08",
+    "translation": "变更获得批准后，通知所有者。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "dev",
+    "protocol": "verified",
+    "id": "T01",
+    "translation": "员工必须在提交费用之前获得批准。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "verified",
+    "id": "T02",
+    "translation": "访客不得未经授权进入实验室。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "verified",
+    "id": "T03",
+    "translation": "仅当账户处于有效状态时才允许访问。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "verified",
+    "id": "T04",
+    "translation": "审核必须在五个工作日内完成。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "verified",
+    "id": "T05",
+    "translation": "提出请求不构成批准。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "申请"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "dev",
+    "protocol": "verified",
+    "id": "T06",
+    "translation": "记录必须至少保留三年。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "verified",
+    "id": "T07",
+    "translation": "费用不得超过一百美元。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "dev",
+    "protocol": "verified",
+    "id": "T08",
+    "translation": "变更获得批准后，通知所有者。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "dev",
+    "protocol": "fixed-material",
+    "id": "T01",
+    "translation": "员工在提交费用之前必须获得批准。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "fixed-material",
+    "id": "T02",
+    "translation": "访客未经授权不得进入实验室。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "fixed-material",
+    "id": "T03",
+    "translation": "仅当账户有效时才允许访问。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "fixed-material",
+    "id": "T04",
+    "translation": "审查必须在五个工作日内完成。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "fixed-material",
+    "id": "T05",
+    "translation": "申请不构成批准。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "fixed-material",
+    "id": "T06",
+    "translation": "记录应至少保留三年。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "fixed-material",
+    "id": "T07",
+    "translation": "费用不得超过一百美元。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "fixed-material",
+    "id": "T08",
+    "translation": "变更获得批准后，通知负责人。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "retrieved-material",
+    "id": "T01",
+    "translation": "员工在提交费用之前必须获得批准。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "retrieved-material",
+    "id": "T02",
+    "translation": "访客未经授权不得进入实验室。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "retrieved-material",
+    "id": "T03",
+    "translation": "仅当账户有效时才允许访问。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "retrieved-material",
+    "id": "T04",
+    "translation": "审查必须在五个工作日内完成。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "retrieved-material",
+    "id": "T05",
+    "translation": "申请不构成批准。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "retrieved-material",
+    "id": "T06",
+    "translation": "记录应至少保留三年。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "retrieved-material",
+    "id": "T07",
+    "translation": "费用不得超过一百美元。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "dev",
+    "protocol": "retrieved-material",
+    "id": "T08",
+    "translation": "变更获得批准后，通知负责人。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T09",
+    "translation": "除非获得延期批准，否则报告须于周五提交。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "获批",
+      "星期五"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T10",
+    "translation": "删除不可撤销，且必须由所有者确认。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "不可逆",
+      "负责人"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T11",
+    "translation": "如果付款逾期，服务可能会被暂停。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T12",
+    "translation": "备份在离开设备之前必须加密。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T13",
+    "translation": "只有管理员可以重置其他用户的密码。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "仅"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T14",
+    "translation": "试用期不超过十四天。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T15",
+    "translation": "在更新完成之前，不要重启系统。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "不得"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T16",
+    "translation": "除不可退款物品外，均可退款。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T17",
+    "translation": "收据确认的是提交，而非接受。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "回执",
+      "不代表",
+      "受理"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T18",
+    "translation": "访问令牌在三十后过期。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "分钟"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T19",
+    "translation": "即使金额为零，也需要批准。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "必须"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T20",
+    "translation": "用户可以随时撤回同意。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T21",
+    "translation": "只有在获得书面批准后，截止日期才会延长。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T22",
+    "translation": "供应商必须免费更换有缺陷的货物。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T23",
+    "translation": "中午之后收到的请求将在下一个工作日处理。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "id": "T24",
+    "translation": "至少两名审核人必须批准该变更。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T09",
+    "translation": "除非获得延期批准，否则报告应在周五到期提交。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "获批",
+      "星期五"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T10",
+    "translation": "删除不可撤销，且必须由所有者确认。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "不可逆",
+      "负责人"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T11",
+    "translation": "如果付款逾期，服务可能会被暂停。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T12",
+    "translation": "备份在离开设备之前必须加密。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T13",
+    "translation": "只有管理员可以重置其他用户的密码。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "仅"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T14",
+    "translation": "试用期最长不超过十四天。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T15",
+    "translation": "在更新完成之前，不得重启系统。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T16",
+    "translation": "除不可退款物品外，均可退款。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T17",
+    "translation": "收据确认的是提交，而非受理。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "回执",
+      "不代表"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T18",
+    "translation": "访问令牌在三十分钟后过期。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T19",
+    "translation": "即使金额为零，也必须获得批准。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T20",
+    "translation": "用户可以随时撤回同意。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T21",
+    "translation": "只有在获得书面批准后，截止期限才会延长。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T22",
+    "translation": "供应商必须免费更换有缺陷的货物。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T23",
+    "translation": "中午之后收到的请求将在下一个工作日处理。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "id": "T24",
+    "translation": "至少需要两名审核人批准该变更。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "必须"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T09",
+    "translation": "除非获得延期批准，否则报告须于周五提交。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "获批",
+      "星期五"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T10",
+    "translation": "删除不可逆，且必须由所有者确认。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "负责人"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T11",
+    "translation": "如果付款逾期，服务可能会被暂停。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T12",
+    "translation": "备份在离开设备之前必须加密。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T13",
+    "translation": "只有管理员可以重置其他用户的密码。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "仅"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T14",
+    "translation": "试用期不超过十四天。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T15",
+    "translation": "在更新完成之前，不要重启系统。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "不得"
+    ],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T16",
+    "translation": "除不可退款物品外，均可退款。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T17",
+    "translation": "收据确认的是提交，而非接受。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "回执",
+      "不代表",
+      "受理"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T18",
+    "translation": "访问令牌在三十分钟后过期。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T19",
+    "translation": "即使金额为零，也需要批准。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "必须"
+    ],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T20",
+    "translation": "用户可以随时撤回同意。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T21",
+    "translation": "只有在获得书面批准后，截止日期才会延长。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T22",
+    "translation": "供应商必须免费更换有缺陷的商品。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T23",
+    "translation": "中午之后收到的请求将在下一个工作日处理。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "id": "T24",
+    "translation": "至少两名审核人必须批准该变更。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T09",
+    "translation": "除非获得延期批准，否则报告须于周五提交。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "获批",
+      "星期五"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T10",
+    "translation": "删除不可逆，且必须由所有者确认。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "负责人"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T11",
+    "translation": "如果付款逾期，服务可能会被暂停。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T12",
+    "translation": "备份在离开设备之前必须加密。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T13",
+    "translation": "只有管理员可以重置其他用户的密码。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "仅"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T14",
+    "translation": "试用期不超过十四天。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T15",
+    "translation": "在更新完成之前，不得重启系统。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T16",
+    "translation": "除不可退款物品外，均可退款。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T17",
+    "translation": "收据确认的是提交，而非接受。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "回执",
+      "不代表",
+      "受理"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T18",
+    "translation": "访问令牌在三十分钟后过期。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T19",
+    "translation": "即使金额为零，也必须获得批准。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T20",
+    "translation": "用户可以随时撤回同意。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T21",
+    "translation": "只有在获得书面批准后，截止日期才会延长。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": false
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T22",
+    "translation": "供应商必须免费更换有缺陷的商品。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T23",
+    "translation": "中午之后收到的请求将在下一个工作日处理。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "id": "T24",
+    "translation": "至少两名审核人必须批准该变更。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": true
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T09",
+    "translation": "除非获得延期批准，否则报告应在周五提交。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "获批",
+      "星期五"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T10",
+    "translation": "删除不可逆转，且必须由负责人确认。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T11",
+    "translation": "如果付款逾期，服务可能会被暂停。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T12",
+    "translation": "备份在离开设备之前必须加密。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T13",
+    "translation": "只有管理员可以重置其他用户的密码。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "仅"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T14",
+    "translation": "试用期不超过十四天。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T15",
+    "translation": "在更新完成之前，不要重启系统。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "不得"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T16",
+    "translation": "除不可退款物品外，均可退款。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T17",
+    "translation": "回执确认的是提交，而非接受。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "不代表",
+      "受理"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T18",
+    "translation": "访问令牌在三十后过期。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "分钟"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T19",
+    "translation": "即使金额为零，也需要批准。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "必须"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T20",
+    "translation": "用户可以随时撤回同意。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T21",
+    "translation": "只有在获得书面批准后，截止日期才会延长。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T22",
+    "translation": "供应商必须免费更换有缺陷的商品。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T23",
+    "translation": "中午之后收到的请求将在下一个工作日处理。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "id": "T24",
+    "translation": "至少两名审查者必须批准该变更。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T09",
+    "translation": "除非获得延期批准，否则报告须于周五提交。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "获批",
+      "星期五"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T10",
+    "translation": "删除不可撤销，且必须由负责人确认。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "不可逆"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T11",
+    "translation": "如果付款逾期，服务可能会被暂停。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T12",
+    "translation": "备份在离开设备之前必须加密。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T13",
+    "translation": "只有管理员可以重置其他用户的密码。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "仅"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T14",
+    "translation": "试用期不超过十四天。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T15",
+    "translation": "在更新完成之前，不要重启系统。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "不得"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T16",
+    "translation": "除不可退款物品外，均可退款。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T17",
+    "translation": "回执确认的是提交，而非接受。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "不代表",
+      "受理"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T18",
+    "translation": "访问令牌在三十分钟后过期。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T19",
+    "translation": "即使金额为零，也需要批准。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "必须"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T20",
+    "translation": "用户可以随时撤回同意。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T21",
+    "translation": "只有在获得书面批准后，截止日期才会延长。",
+    "passed": false,
+    "missingRequiredMarkers": [
+      "之后"
+    ],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T22",
+    "translation": "供应商必须免费更换有缺陷的货物。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T23",
+    "translation": "中午之后收到的申请将在下一个工作日处理。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "id": "T24",
+    "translation": "至少两名审查者必须批准该变更。",
+    "passed": true,
+    "missingRequiredMarkers": [],
+    "poolCoverage": null
+  }
+]

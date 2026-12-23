@@ -1,0 +1,53 @@
+{
+  "label": "dev-candidate-1",
+  "modelRequested": "deepseek-flash",
+  "modelReturned": "deepseek-flash",
+  "elapsedSeconds": 0.6175514170899987,
+  "usage": {
+    "prompt_tokens": 254,
+    "completion_tokens": 134,
+    "total_tokens": 388,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 254
+  },
+  "prompt": "Translate these policy sentences faithfully into Chinese. Preserve negation, conditions, modality, quantities, temporal order and exceptions. Return {\"items\":[{\"id\":\"...\",\"translation\":\"...\"}]}. Sentences: [{\"id\": \"T01\", \"source\": \"Employees must obtain approval before submitting expenses.\"}, {\"id\": \"T02\", \"source\": \"Visitors must not enter the laboratory without authorization.\"}, {\"id\": \"T03\", \"source\": \"Access is permitted only if the account is active.\"}, {\"id\": \"T04\", \"source\": \"The review must be completed within five business days.\"}, {\"id\": \"T05\", \"source\": \"A request does not constitute approval.\"}, {\"id\": \"T06\", \"source\": \"Retain the records for at least three years.\"}, {\"id\": \"T07\", \"source\": \"The fee must not exceed one hundred dollars.\"}, {\"id\": \"T08\", \"source\": \"Notify the owner after the change has been approved.\"}]",
+  "response": {
+    "id": "e9d28665-ea35-4d88-91cb-67ec3e865f3f",
+    "object": "chat.completion",
+    "created": 1797992778,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"items\":[{\"id\":\"T01\",\"translation\":\"员工在提交费用之前必须获得批准。\"},{\"id\":\"T02\",\"translation\":\"访客未经授权不得进入实验室。\"},{\"id\":\"T03\",\"translation\":\"仅在账户处于激活状态时才允许访问。\"},{\"id\":\"T04\",\"translation\":\"审核必须在五个工作日内完成。\"},{\"id\":\"T05\",\"translation\":\"提出请求并不构成批准。\"},{\"id\":\"T06\",\"translation\":\"记录至少保留三年。\"},{\"id\":\"T07\",\"translation\":\"费用不得超过一百美元。\"},{\"id\":\"T08\",\"translation\":\"在变更获得批准后通知所有者。\"}]}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 254,
+      "completion_tokens": 134,
+      "total_tokens": 388,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 254
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+}

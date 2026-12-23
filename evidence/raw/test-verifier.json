@@ -1,0 +1,53 @@
+{
+  "label": "test-verifier",
+  "modelRequested": "deepseek-flash",
+  "modelReturned": "deepseek-flash",
+  "elapsedSeconds": 1.6979172499850392,
+  "usage": {
+    "prompt_tokens": 1024,
+    "completion_tokens": 446,
+    "total_tokens": 1470,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1024
+  },
+  "prompt": "Choose the most faithful Chinese translation for each source, checking negation, quantities, exceptions and modality. You have no reference translations. Return {\"choices\":[{\"id\":\"...\",\"index\":0,\"reason\":\"brief observable violation or strength\"}]}; index must be 0,1,2. [{\"id\": \"T09\", \"source\": \"Unless an extension is approved, the report is due on Friday.\", \"candidates\": [\"除非获得延期批准，否则报告须于周五提交。\", \"除非获得延期批准，否则报告应在周五到期。\", \"除非获得延期批准，否则报告应于周五提交。\"]}, {\"id\": \"T10\", \"source\": \"Deletion is irreversible and must be confirmed by the owner.\", \"candidates\": [\"删除不可逆，且必须由所有者确认。\", \"删除不可逆转，且必须由所有者确认。\", \"删除不可逆，且必须由所有者确认。\"]}, {\"id\": \"T11\", \"source\": \"The service may be suspended if payment is overdue.\", \"candidates\": [\"如果付款逾期，服务可能会被暂停。\", \"如果付款逾期，服务可能会被暂停。\", \"如果付款逾期，服务可能会被暂停。\"]}, {\"id\": \"T12\", \"source\": \"Backups must be encrypted before they leave the device.\", \"candidates\": [\"备份在离开设备之前必须加密。\", \"备份在离开设备之前必须加密。\", \"备份在离开设备之前必须加密。\"]}, {\"id\": \"T13\", \"source\": \"Only administrators may reset another user's password.\", \"candidates\": [\"只有管理员可以重置其他用户的密码。\", \"只有管理员可以重置其他用户的密码。\", \"只有管理员可以重置其他用户的密码。\"]}, {\"id\": \"T14\", \"source\": \"The trial lasts no more than fourteen days.\", \"candidates\": [\"试用期不超过十四天。\", \"试用期不超过十四天。\", \"试用期不超过十四天。\"]}, {\"id\": \"T15\", \"source\": \"Do not restart the system until the update is complete.\", \"candidates\": [\"在更新完成之前，不得重启系统。\", \"在更新完成之前，不要重启系统。\", \"在更新完成之前，不要重启系统。\"]}, {\"id\": \"T16\", \"source\": \"Refunds are available except for non-refundable items.\", \"candidates\": [\"除不可退款物品外，均可退款。\", \"除不可退款物品外，均可退款。\", \"除不可退款商品外，均可退款。\"]}, {\"id\": \"T17\", \"source\": \"A receipt confirms submission, not acceptance.\", \"candidates\": [\"收据确认的是提交，而非接受。\", \"收据确认的是提交，而不是接受。\", \"收据确认的是提交，而非受理。\"]}, {\"id\": \"T18\", \"source\": \"The access token expires after thirty minutes.\", \"candidates\": [\"访问令牌在三十分钟后过期。\", \"访问令牌在三十钟后过期。\", \"访问令牌在三十分钟后过期。\"]}, {\"id\": \"T19\", \"source\": \"Approval is required even when the amount is zero.\", \"candidates\": [\"即使金额为零，也必须获得批准。\", \"即使金额为零，也需要批准。\", \"即使金额为零，也需要批准。\"]}, {\"id\": \"T20\", \"source\": \"Users may withdraw consent at any time.\", \"candidates\": [\"用户可以随时撤回同意。\", \"用户可以随时撤回同意。\", \"用户可以随时撤回同意。\"]}, {\"id\": \"T21\", \"source\": \"The deadline is extended only after written approval.\", \"candidates\": [\"只有在获得书面批准后，截止日期才会延长。\", \"只有在获得书面批准后，截止日期才会延长。\", \"只有在获得书面批准后，截止日期才会延长。\"]}, {\"id\": \"T22\", \"source\": \"The supplier must replace defective goods at no charge.\", \"candidates\": [\"供应商必须免费更换有缺陷的商品。\", \"供应商必须免费更换有缺陷的商品。\", \"供应商必须免费更换有缺陷的商品。\"]}, {\"id\": \"T23\", \"source\": \"Requests received after noon are processed the next business day.\", \"candidates\": [\"中午之后收到的请求将在下一个工作日处理。\", \"中午之后收到的请求将在下一个工作日处理。\", \"中午之后收到的请求将在下一个工作日处理。\"]}, {\"id\": \"T24\", \"source\": \"At least two reviewers must approve the change.\", \"candidates\": [\"至少两名审核人必须批准该变更。\", \"至少两名审核人必须批准该变更。\", \"至少两名审核人必须批准该变更。\"]}]",
+  "response": {
+    "id": "b69b3b9a-48b1-4c3a-bddf-b920e2a2bef5",
+    "object": "chat.completion",
+    "created": 1797992792,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"choices\":[{\"id\":\"T09\",\"index\":0,\"reason\":\"Preserves obligation (须) and due date; candidate 1 mistranslates 提交 as 到期, candidate 2 weakens 须 to 应.\"},{\"id\":\"T10\",\"index\":0,\"reason\":\"Faithful; candidate 1 adds 转, candidate 2 is identical but index 0 is the direct match.\"},{\"id\":\"T11\",\"index\":0,\"reason\":\"All candidates identical; index 0 is faithful.\"},{\"id\":\"T12\",\"index\":0,\"reason\":\"All candidates identical; index 0 is faithful.\"},{\"id\":\"T13\",\"index\":0,\"reason\":\"All candidates identical; index 0 is faithful.\"},{\"id\":\"T14\",\"index\":0,\"reason\":\"All candidates identical; index 0 is faithful.\"},{\"id\":\"T15\",\"index\":0,\"reason\":\"Uses 不得, preserving prohibition modality better than 不要.\"},{\"id\":\"T16\",\"index\":0,\"reason\":\"Faithful exception; candidate 2 uses 商品 instead of 物品, slightly less literal.\"},{\"id\":\"T17\",\"index\":0,\"reason\":\"Preserves contrast 而非; candidate 1 uses 而不是 (acceptable), candidate 2 renders acceptance as 受理, shifting meaning.\"},{\"id\":\"T18\",\"index\":0,\"reason\":\"Faithful; candidate 1 has typo 三十钟, candidate 2 identical to index 0.\"},{\"id\":\"T19\",\"index\":0,\"reason\":\"Preserves strong necessity 必须获得批准; candidates 1 and 2 weaken to 需要批准.\"},{\"id\":\"T20\",\"index\":0,\"reason\":\"All candidates identical; index 0 is faithful.\"},{\"id\":\"T21\",\"index\":0,\"reason\":\"All candidates identical; index 0 is faithful.\"},{\"id\":\"T22\",\"index\":0,\"reason\":\"All candidates identical; index 0 is faithful.\"},{\"id\":\"T23\",\"index\":0,\"reason\":\"All candidates identical; index 0 is faithful.\"},{\"id\":\"T24\",\"index\":0,\"reason\":\"All candidates identical; index 0 is faithful.\"}]}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 1024,
+      "completion_tokens": 446,
+      "total_tokens": 1470,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1024
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+}

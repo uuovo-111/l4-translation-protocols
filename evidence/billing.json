@@ -1,0 +1,9 @@
+{
+  "actualCalls": {
+    "calls": 18,
+    "seconds": 23.26270345901139,
+    "promptTokens": 8797,
+    "completionTokens": 4634
+  },
+  "note": "Protocol costs include their full candidate generation. Candidate pool is shared once in actual billing; protocol totals must not be summed as billed cost."
+}

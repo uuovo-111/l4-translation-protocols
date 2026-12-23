@@ -1,0 +1,11 @@
+test_accounting (test_protocols.ProtocolTests.test_accounting) ... ok
+test_incomplete_response_rejected (test_protocols.ProtocolTests.test_incomplete_response_rejected) ... ok
+test_missing_unit_fails (test_protocols.ProtocolTests.test_missing_unit_fails) ... ok
+test_prompts_exclude_private_labels (test_protocols.ProtocolTests.test_prompts_exclude_private_labels) ... ok
+test_saved_protocol_pairing (test_protocols.ProtocolTests.test_saved_protocol_pairing) ... ok
+test_vote_and_tie (test_protocols.ProtocolTests.test_vote_and_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK

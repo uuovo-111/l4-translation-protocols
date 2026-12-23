@@ -1,0 +1,53 @@
+{
+  "label": "dev-verifier",
+  "modelRequested": "deepseek-flash",
+  "modelReturned": "deepseek-flash",
+  "elapsedSeconds": 1.1211654590442777,
+  "usage": {
+    "prompt_tokens": 527,
+    "completion_tokens": 193,
+    "total_tokens": 720,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 527
+  },
+  "prompt": "Choose the most faithful Chinese translation for each source, checking negation, quantities, exceptions and modality. You have no reference translations. Return {\"choices\":[{\"id\":\"...\",\"index\":0,\"reason\":\"brief observable violation or strength\"}]}; index must be 0,1,2. [{\"id\": \"T01\", \"source\": \"Employees must obtain approval before submitting expenses.\", \"candidates\": [\"员工必须在提交费用之前获得批准。\", \"员工在提交费用之前必须获得批准。\", \"员工在提交费用之前必须获得批准。\"]}, {\"id\": \"T02\", \"source\": \"Visitors must not enter the laboratory without authorization.\", \"candidates\": [\"访客不得未经授权进入实验室。\", \"访客未经授权不得进入实验室。\", \"访客未经授权不得进入实验室。\"]}, {\"id\": \"T03\", \"source\": \"Access is permitted only if the account is active.\", \"candidates\": [\"仅当账户处于有效状态时才允许访问。\", \"仅在账户处于激活状态时才允许访问。\", \"仅当账户处于活跃状态时，才允许访问。\"]}, {\"id\": \"T04\", \"source\": \"The review must be completed within five business days.\", \"candidates\": [\"审核必须在五个工作日内完成。\", \"审核必须在五个工作日内完成。\", \"审查必须在五个工作日内完成。\"]}, {\"id\": \"T05\", \"source\": \"A request does not constitute approval.\", \"candidates\": [\"提出请求不构成批准。\", \"提出请求并不构成批准。\", \"请求不构成批准。\"]}, {\"id\": \"T06\", \"source\": \"Retain the records for at least three years.\", \"candidates\": [\"记录必须至少保留三年。\", \"记录至少保留三年。\", \"记录应至少保留三年。\"]}, {\"id\": \"T07\", \"source\": \"The fee must not exceed one hundred dollars.\", \"candidates\": [\"费用不得超过一百美元。\", \"费用不得超过一百美元。\", \"费用不得超过一百美元。\"]}, {\"id\": \"T08\", \"source\": \"Notify the owner after the change has been approved.\", \"candidates\": [\"变更获得批准后，通知所有者。\", \"在变更获得批准后通知所有者。\", \"变更获得批准后，通知所有者。\"]}]",
+  "response": {
+    "id": "940b8b62-85a2-4966-8c05-6e21d9d8447e",
+    "object": "chat.completion",
+    "created": 1797992779,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"choices\":[{\"id\":\"T01\",\"index\":0,\"reason\":\"Preserves mandatory modality and the before-submission ordering.\"},{\"id\":\"T02\",\"index\":0,\"reason\":\"Preserves prohibition and the without-authorization condition.\"},{\"id\":\"T03\",\"index\":0,\"reason\":\"Preserves the only-if condition and active-account requirement.\"},{\"id\":\"T04\",\"index\":0,\"reason\":\"Preserves must, five business days, and within.\"},{\"id\":\"T05\",\"index\":0,\"reason\":\"Preserves negation and the request-as-subject.\"},{\"id\":\"T06\",\"index\":0,\"reason\":\"Preserves the at-least-three-years quantity and obligation.\"},{\"id\":\"T07\",\"index\":0,\"reason\":\"Preserves the must-not-exceed limit of one hundred dollars.\"},{\"id\":\"T08\",\"index\":0,\"reason\":\"Preserves the after-approval temporal condition and notify instruction.\"}]}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 527,
+      "completion_tokens": 193,
+      "total_tokens": 720,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 527
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+}

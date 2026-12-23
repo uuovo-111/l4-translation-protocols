@@ -1,0 +1,130 @@
+{
+  "pool": [
+    {
+      "T01": "员工必须在提交费用之前获得批准。",
+      "T02": "访客不得未经授权进入实验室。",
+      "T03": "仅当账户处于有效状态时才允许访问。",
+      "T04": "审核必须在五个工作日内完成。",
+      "T05": "提出请求不构成批准。",
+      "T06": "记录必须至少保留三年。",
+      "T07": "费用不得超过一百美元。",
+      "T08": "变更获得批准后，通知所有者。"
+    },
+    {
+      "T01": "员工在提交费用之前必须获得批准。",
+      "T02": "访客未经授权不得进入实验室。",
+      "T03": "仅在账户处于激活状态时才允许访问。",
+      "T04": "审核必须在五个工作日内完成。",
+      "T05": "提出请求并不构成批准。",
+      "T06": "记录至少保留三年。",
+      "T07": "费用不得超过一百美元。",
+      "T08": "在变更获得批准后通知所有者。"
+    },
+    {
+      "T01": "员工在提交费用之前必须获得批准。",
+      "T02": "访客未经授权不得进入实验室。",
+      "T03": "仅当账户处于活跃状态时，才允许访问。",
+      "T04": "审查必须在五个工作日内完成。",
+      "T05": "请求不构成批准。",
+      "T06": "记录应至少保留三年。",
+      "T07": "费用不得超过一百美元。",
+      "T08": "变更获得批准后，通知所有者。"
+    }
+  ],
+  "choices": {
+    "T01": {
+      "id": "T01",
+      "index": 0,
+      "reason": "Preserves mandatory modality and the before-submission ordering."
+    },
+    "T02": {
+      "id": "T02",
+      "index": 0,
+      "reason": "Preserves prohibition and the without-authorization condition."
+    },
+    "T03": {
+      "id": "T03",
+      "index": 0,
+      "reason": "Preserves the only-if condition and active-account requirement."
+    },
+    "T04": {
+      "id": "T04",
+      "index": 0,
+      "reason": "Preserves must, five business days, and within."
+    },
+    "T05": {
+      "id": "T05",
+      "index": 0,
+      "reason": "Preserves negation and the request-as-subject."
+    },
+    "T06": {
+      "id": "T06",
+      "index": 0,
+      "reason": "Preserves the at-least-three-years quantity and obligation."
+    },
+    "T07": {
+      "id": "T07",
+      "index": 0,
+      "reason": "Preserves the must-not-exceed limit of one hundred dollars."
+    },
+    "T08": {
+      "id": "T08",
+      "index": 0,
+      "reason": "Preserves the after-approval temporal condition and notify instruction."
+    }
+  },
+  "fixed": {
+    "T01": {
+      "approval": "批准"
+    },
+    "T02": {
+      "authorization": "授权"
+    },
+    "T03": {
+      "active": "有效"
+    },
+    "T04": {
+      "business days": "工作日"
+    },
+    "T05": {
+      "request": "申请"
+    },
+    "T06": {
+      "records": "记录"
+    },
+    "T07": {
+      "fee": "费用"
+    },
+    "T08": {
+      "owner": "负责人"
+    }
+  },
+  "retrieved": {
+    "T01": {
+      "approval": "批准"
+    },
+    "T02": {
+      "authorization": "授权"
+    },
+    "T03": {
+      "active": "有效"
+    },
+    "T04": {
+      "business days": "工作日",
+      "business day": "工作日"
+    },
+    "T05": {
+      "approval": "批准",
+      "request": "申请"
+    },
+    "T06": {
+      "records": "记录"
+    },
+    "T07": {
+      "fee": "费用"
+    },
+    "T08": {
+      "owner": "负责人"
+    }
+  }
+}

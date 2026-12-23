@@ -1,0 +1,53 @@
+{
+  "label": "dev-decomposed",
+  "modelRequested": "deepseek-flash",
+  "modelReturned": "deepseek-flash",
+  "elapsedSeconds": 0.7315284160431474,
+  "usage": {
+    "prompt_tokens": 633,
+    "completion_tokens": 137,
+    "total_tokens": 770,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 505
+  },
+  "prompt": "Translate these policy sentences faithfully into Chinese. Preserve negation, conditions, modality, quantities, temporal order and exceptions. Return {\"items\":[{\"id\":\"...\",\"translation\":\"...\"}]}. Sentences: [{\"id\": \"T01\", \"source\": \"Employees must obtain approval before submitting expenses.\"}, {\"id\": \"T02\", \"source\": \"Visitors must not enter the laboratory without authorization.\"}, {\"id\": \"T03\", \"source\": \"Access is permitted only if the account is active.\"}, {\"id\": \"T04\", \"source\": \"The review must be completed within five business days.\"}, {\"id\": \"T05\", \"source\": \"A request does not constitute approval.\"}, {\"id\": \"T06\", \"source\": \"Retain the records for at least three years.\"}, {\"id\": \"T07\", \"source\": \"The fee must not exceed one hundred dollars.\"}, {\"id\": \"T08\", \"source\": \"Notify the owner after the change has been approved.\"}]\nChecked constraints: {\"constraints\": [{\"id\": \"T01\", \"constraints\": [\"Preserve the obligation that employees obtain approval.\", \"Preserve the temporal order: approval before submitting expenses.\", \"Do not weaken the requirement to a recommendation.\"]}, {\"id\": \"T02\", \"constraints\": [\"Preserve the prohibition on visitors entering the laboratory.\", \"Preserve the condition 'without authorization'.\", \"Do not weaken the prohibition to a caution.\"]}, {\"id\": \"T03\", \"constraints\": [\"Preserve that access is permitted only under the stated condition.\", \"Preserve the condition that the account is active.\", \"Do not imply access is permitted when the account is inactive.\"]}, {\"id\": \"T04\", \"constraints\": [\"Preserve the obligation that the review be completed.\", \"Preserve the deadline of five business days.\", \"Preserve 'business days' rather than calendar days.\"]}, {\"id\": \"T05\", \"constraints\": [\"Preserve the negation: a request is not approval.\", \"Do not imply that a request may constitute approval.\", \"Keep the distinction between request and approval.\"]}, {\"id\": \"T06\", \"constraints\": [\"Preserve the obligation to retain the records.\", \"Preserve the minimum duration of three years.\", \"Do not weaken 'at least' to an exact or shorter period.\"]}, {\"id\": \"T07\", \"constraints\": [\"Preserve the prohibition that the fee exceed one hundred dollars.\", \"Preserve the amount of one hundred dollars.\", \"Do not weaken the limit to a suggestion.\"]}, {\"id\": \"T08\", \"constraints\": [\"Preserve the obligation to notify the owner.\", \"Preserve the temporal order: notification after approval of the change.\", \"Do not imply notification before approval.\"]}]}",
+  "response": {
+    "id": "5d9cd243-c438-40f2-8258-a620f299fc00",
+    "object": "chat.completion",
+    "created": 1797992775,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"items\":[{\"id\":\"T01\",\"translation\":\"员工在提交费用之前必须获得批准。\"},{\"id\":\"T02\",\"translation\":\"访客未经授权不得进入实验室。\"},{\"id\":\"T03\",\"translation\":\"仅当账户处于活跃状态时才允许访问。\"},{\"id\":\"T04\",\"translation\":\"审核必须在五个工作日内完成。\"},{\"id\":\"T05\",\"translation\":\"提出请求并不构成批准。\"},{\"id\":\"T06\",\"translation\":\"记录必须至少保留三年。\"},{\"id\":\"T07\",\"translation\":\"费用不得超过一百美元。\"},{\"id\":\"T08\",\"translation\":\"变更获得批准后，必须通知所有者。\"}]}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 633,
+      "completion_tokens": 137,
+      "total_tokens": 770,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 505
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "label": "test-retrieved-material",
+  "modelRequested": "deepseek-flash",
+  "modelReturned": "deepseek-flash",
+  "elapsedSeconds": 1.5112000422086567,
+  "usage": {
+    "prompt_tokens": 642,
+    "completion_tokens": 286,
+    "total_tokens": 928,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 258
+  },
+  "prompt": "Translate these policy sentences faithfully into Chinese. Preserve negation, conditions, modality, quantities, temporal order and exceptions. Return {\"items\":[{\"id\":\"...\",\"translation\":\"...\"}]}. Sentences: [{\"id\": \"T09\", \"source\": \"Unless an extension is approved, the report is due on Friday.\"}, {\"id\": \"T10\", \"source\": \"Deletion is irreversible and must be confirmed by the owner.\"}, {\"id\": \"T11\", \"source\": \"The service may be suspended if payment is overdue.\"}, {\"id\": \"T12\", \"source\": \"Backups must be encrypted before they leave the device.\"}, {\"id\": \"T13\", \"source\": \"Only administrators may reset another user's password.\"}, {\"id\": \"T14\", \"source\": \"The trial lasts no more than fourteen days.\"}, {\"id\": \"T15\", \"source\": \"Do not restart the system until the update is complete.\"}, {\"id\": \"T16\", \"source\": \"Refunds are available except for non-refundable items.\"}, {\"id\": \"T17\", \"source\": \"A receipt confirms submission, not acceptance.\"}, {\"id\": \"T18\", \"source\": \"The access token expires after thirty minutes.\"}, {\"id\": \"T19\", \"source\": \"Approval is required even when the amount is zero.\"}, {\"id\": \"T20\", \"source\": \"Users may withdraw consent at any time.\"}, {\"id\": \"T21\", \"source\": \"The deadline is extended only after written approval.\"}, {\"id\": \"T22\", \"source\": \"The supplier must replace defective goods at no charge.\"}, {\"id\": \"T23\", \"source\": \"Requests received after noon are processed the next business day.\"}, {\"id\": \"T24\", \"source\": \"At least two reviewers must approve the change.\"}]\nAuthoritative glossary (use where applicable): {\"T09\": {\"extension\": \"延期\"}, \"T10\": {\"owner\": \"负责人\"}, \"T11\": {\"suspended\": \"暂停\"}, \"T12\": {\"backups\": \"备份\"}, \"T13\": {\"administrators\": \"管理员\"}, \"T14\": {\"trial\": \"试用期\"}, \"T15\": {\"restart\": \"重启\"}, \"T16\": {\"non-refundable\": \"不可退款\"}, \"T17\": {\"receipt\": \"回执\"}, \"T18\": {\"access token\": \"访问令牌\"}, \"T19\": {\"approval\": \"批准\"}, \"T20\": {\"consent\": \"同意\"}, \"T21\": {\"approval\": \"批准\", \"deadline\": \"截止日期\"}, \"T22\": {\"supplier\": \"供应商\"}, \"T23\": {\"request\": \"申请\", \"business day\": \"工作日\"}, \"T24\": {\"reviewers\": \"审查者\"}}",
+  "response": {
+    "id": "ffb8bcdc-d49f-459a-9762-555c30ff555c",
+    "object": "chat.completion",
+    "created": 1797992795,
+    "model": "deepseek-flash",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"items\":[{\"id\":\"T09\",\"translation\":\"除非获得延期批准，否则报告须于周五提交。\"},{\"id\":\"T10\",\"translation\":\"删除不可撤销，且必须由负责人确认。\"},{\"id\":\"T11\",\"translation\":\"如果付款逾期，服务可能会被暂停。\"},{\"id\":\"T12\",\"translation\":\"备份在离开设备之前必须加密。\"},{\"id\":\"T13\",\"translation\":\"只有管理员可以重置其他用户的密码。\"},{\"id\":\"T14\",\"translation\":\"试用期不超过十四天。\"},{\"id\":\"T15\",\"translation\":\"在更新完成之前，不要重启系统。\"},{\"id\":\"T16\",\"translation\":\"除不可退款物品外，均可退款。\"},{\"id\":\"T17\",\"translation\":\"回执确认的是提交，而非接受。\"},{\"id\":\"T18\",\"translation\":\"访问令牌在三十分钟后过期。\"},{\"id\":\"T19\",\"translation\":\"即使金额为零，也需要批准。\"},{\"id\":\"T20\",\"translation\":\"用户可以随时撤回同意。\"},{\"id\":\"T21\",\"translation\":\"只有在获得书面批准后，截止日期才会延长。\"},{\"id\":\"T22\",\"translation\":\"供应商必须免费更换有缺陷的货物。\"},{\"id\":\"T23\",\"translation\":\"中午之后收到的申请将在下一个工作日处理。\"},{\"id\":\"T24\",\"translation\":\"至少两名审查者必须批准该变更。\"}]}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 642,
+      "completion_tokens": 286,
+      "total_tokens": 928,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 258
+    },
+    "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+  }
+}

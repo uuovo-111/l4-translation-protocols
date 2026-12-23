@@ -1,0 +1,122 @@
+[
+  {
+    "split": "dev",
+    "protocol": "direct",
+    "n": 8,
+    "passed": 5,
+    "calls": 1,
+    "seconds": 0.9013497498817742,
+    "promptTokens": 254,
+    "completionTokens": 136
+  },
+  {
+    "split": "dev",
+    "protocol": "decomposed",
+    "n": 8,
+    "passed": 5,
+    "calls": 2,
+    "seconds": 2.3668878749012947,
+    "promptTokens": 882,
+    "completionTokens": 487
+  },
+  {
+    "split": "dev",
+    "protocol": "majority",
+    "n": 8,
+    "passed": 6,
+    "calls": 3,
+    "seconds": 3.0235524992458522,
+    "promptTokens": 762,
+    "completionTokens": 406
+  },
+  {
+    "split": "dev",
+    "protocol": "verified",
+    "n": 8,
+    "passed": 6,
+    "calls": 4,
+    "seconds": 4.14471795829013,
+    "promptTokens": 1289,
+    "completionTokens": 599
+  },
+  {
+    "split": "dev",
+    "protocol": "fixed-material",
+    "n": 8,
+    "passed": 7,
+    "calls": 1,
+    "seconds": 0.9826427090447396,
+    "promptTokens": 347,
+    "completionTokens": 133
+  },
+  {
+    "split": "dev",
+    "protocol": "retrieved-material",
+    "n": 8,
+    "passed": 7,
+    "calls": 1,
+    "seconds": 0.7122779169585556,
+    "promptTokens": 361,
+    "completionTokens": 133
+  },
+  {
+    "split": "test",
+    "protocol": "direct",
+    "n": 16,
+    "passed": 8,
+    "calls": 1,
+    "seconds": 1.1242700000293553,
+    "promptTokens": 437,
+    "completionTokens": 286
+  },
+  {
+    "split": "test",
+    "protocol": "decomposed",
+    "n": 16,
+    "passed": 10,
+    "calls": 2,
+    "seconds": 3.982004542136565,
+    "promptTokens": 1621,
+    "completionTokens": 988
+  },
+  {
+    "split": "test",
+    "protocol": "majority",
+    "n": 16,
+    "passed": 9,
+    "calls": 3,
+    "seconds": 4.578503540717065,
+    "promptTokens": 1311,
+    "completionTokens": 856
+  },
+  {
+    "split": "test",
+    "protocol": "verified",
+    "n": 16,
+    "passed": 11,
+    "calls": 4,
+    "seconds": 6.276420790702105,
+    "promptTokens": 2335,
+    "completionTokens": 1302
+  },
+  {
+    "split": "test",
+    "protocol": "fixed-material",
+    "n": 16,
+    "passed": 9,
+    "calls": 1,
+    "seconds": 1.2609318748582155,
+    "promptTokens": 629,
+    "completionTokens": 284
+  },
+  {
+    "split": "test",
+    "protocol": "retrieved-material",
+    "n": 16,
+    "passed": 9,
+    "calls": 1,
+    "seconds": 1.5112000422086567,
+    "promptTokens": 642,
+    "completionTokens": 286
+  }
+]

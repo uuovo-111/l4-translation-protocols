@@ -1,0 +1,242 @@
+{
+  "pool": [
+    {
+      "T09": "除非获得延期批准，否则报告须于周五提交。",
+      "T10": "删除不可逆，且必须由所有者确认。",
+      "T11": "如果付款逾期，服务可能会被暂停。",
+      "T12": "备份在离开设备之前必须加密。",
+      "T13": "只有管理员可以重置其他用户的密码。",
+      "T14": "试用期不超过十四天。",
+      "T15": "在更新完成之前，不得重启系统。",
+      "T16": "除不可退款物品外，均可退款。",
+      "T17": "收据确认的是提交，而非接受。",
+      "T18": "访问令牌在三十分钟后过期。",
+      "T19": "即使金额为零，也必须获得批准。",
+      "T20": "用户可以随时撤回同意。",
+      "T21": "只有在获得书面批准后，截止日期才会延长。",
+      "T22": "供应商必须免费更换有缺陷的商品。",
+      "T23": "中午之后收到的请求将在下一个工作日处理。",
+      "T24": "至少两名审核人必须批准该变更。"
+    },
+    {
+      "T09": "除非获得延期批准，否则报告应在周五到期。",
+      "T10": "删除不可逆转，且必须由所有者确认。",
+      "T11": "如果付款逾期，服务可能会被暂停。",
+      "T12": "备份在离开设备之前必须加密。",
+      "T13": "只有管理员可以重置其他用户的密码。",
+      "T14": "试用期不超过十四天。",
+      "T15": "在更新完成之前，不要重启系统。",
+      "T16": "除不可退款物品外，均可退款。",
+      "T17": "收据确认的是提交，而不是接受。",
+      "T18": "访问令牌在三十钟后过期。",
+      "T19": "即使金额为零，也需要批准。",
+      "T20": "用户可以随时撤回同意。",
+      "T21": "只有在获得书面批准后，截止日期才会延长。",
+      "T22": "供应商必须免费更换有缺陷的商品。",
+      "T23": "中午之后收到的请求将在下一个工作日处理。",
+      "T24": "至少两名审核人必须批准该变更。"
+    },
+    {
+      "T09": "除非获得延期批准，否则报告应于周五提交。",
+      "T10": "删除不可逆，且必须由所有者确认。",
+      "T11": "如果付款逾期，服务可能会被暂停。",
+      "T12": "备份在离开设备之前必须加密。",
+      "T13": "只有管理员可以重置其他用户的密码。",
+      "T14": "试用期不超过十四天。",
+      "T15": "在更新完成之前，不要重启系统。",
+      "T16": "除不可退款商品外，均可退款。",
+      "T17": "收据确认的是提交，而非受理。",
+      "T18": "访问令牌在三十分钟后过期。",
+      "T19": "即使金额为零，也需要批准。",
+      "T20": "用户可以随时撤回同意。",
+      "T21": "只有在获得书面批准后，截止日期才会延长。",
+      "T22": "供应商必须免费更换有缺陷的商品。",
+      "T23": "中午之后收到的请求将在下一个工作日处理。",
+      "T24": "至少两名审核人必须批准该变更。"
+    }
+  ],
+  "choices": {
+    "T09": {
+      "id": "T09",
+      "index": 0,
+      "reason": "Preserves obligation (须) and due date; candidate 1 mistranslates 提交 as 到期, candidate 2 weakens 须 to 应."
+    },
+    "T10": {
+      "id": "T10",
+      "index": 0,
+      "reason": "Faithful; candidate 1 adds 转, candidate 2 is identical but index 0 is the direct match."
+    },
+    "T11": {
+      "id": "T11",
+      "index": 0,
+      "reason": "All candidates identical; index 0 is faithful."
+    },
+    "T12": {
+      "id": "T12",
+      "index": 0,
+      "reason": "All candidates identical; index 0 is faithful."
+    },
+    "T13": {
+      "id": "T13",
+      "index": 0,
+      "reason": "All candidates identical; index 0 is faithful."
+    },
+    "T14": {
+      "id": "T14",
+      "index": 0,
+      "reason": "All candidates identical; index 0 is faithful."
+    },
+    "T15": {
+      "id": "T15",
+      "index": 0,
+      "reason": "Uses 不得, preserving prohibition modality better than 不要."
+    },
+    "T16": {
+      "id": "T16",
+      "index": 0,
+      "reason": "Faithful exception; candidate 2 uses 商品 instead of 物品, slightly less literal."
+    },
+    "T17": {
+      "id": "T17",
+      "index": 0,
+      "reason": "Preserves contrast 而非; candidate 1 uses 而不是 (acceptable), candidate 2 renders acceptance as 受理, shifting meaning."
+    },
+    "T18": {
+      "id": "T18",
+      "index": 0,
+      "reason": "Faithful; candidate 1 has typo 三十钟, candidate 2 identical to index 0."
+    },
+    "T19": {
+      "id": "T19",
+      "index": 0,
+      "reason": "Preserves strong necessity 必须获得批准; candidates 1 and 2 weaken to 需要批准."
+    },
+    "T20": {
+      "id": "T20",
+      "index": 0,
+      "reason": "All candidates identical; index 0 is faithful."
+    },
+    "T21": {
+      "id": "T21",
+      "index": 0,
+      "reason": "All candidates identical; index 0 is faithful."
+    },
+    "T22": {
+      "id": "T22",
+      "index": 0,
+      "reason": "All candidates identical; index 0 is faithful."
+    },
+    "T23": {
+      "id": "T23",
+      "index": 0,
+      "reason": "All candidates identical; index 0 is faithful."
+    },
+    "T24": {
+      "id": "T24",
+      "index": 0,
+      "reason": "All candidates identical; index 0 is faithful."
+    }
+  },
+  "fixed": {
+    "T09": {
+      "extension": "延期"
+    },
+    "T10": {
+      "owner": "负责人"
+    },
+    "T11": {
+      "suspended": "暂停"
+    },
+    "T12": {
+      "backups": "备份"
+    },
+    "T13": {
+      "administrators": "管理员"
+    },
+    "T14": {
+      "trial": "试用期"
+    },
+    "T15": {
+      "restart": "重启"
+    },
+    "T16": {
+      "non-refundable": "不可退款"
+    },
+    "T17": {
+      "receipt": "回执"
+    },
+    "T18": {
+      "access token": "访问令牌"
+    },
+    "T19": {
+      "approval": "批准"
+    },
+    "T20": {
+      "consent": "同意"
+    },
+    "T21": {
+      "deadline": "截止日期"
+    },
+    "T22": {
+      "supplier": "供应商"
+    },
+    "T23": {
+      "business day": "工作日"
+    },
+    "T24": {
+      "reviewers": "审查者"
+    }
+  },
+  "retrieved": {
+    "T09": {
+      "extension": "延期"
+    },
+    "T10": {
+      "owner": "负责人"
+    },
+    "T11": {
+      "suspended": "暂停"
+    },
+    "T12": {
+      "backups": "备份"
+    },
+    "T13": {
+      "administrators": "管理员"
+    },
+    "T14": {
+      "trial": "试用期"
+    },
+    "T15": {
+      "restart": "重启"
+    },
+    "T16": {
+      "non-refundable": "不可退款"
+    },
+    "T17": {
+      "receipt": "回执"
+    },
+    "T18": {
+      "access token": "访问令牌"
+    },
+    "T19": {
+      "approval": "批准"
+    },
+    "T20": {
+      "consent": "同意"
+    },
+    "T21": {
+      "approval": "批准",
+      "deadline": "截止日期"
+    },
+    "T22": {
+      "supplier": "供应商"
+    },
+    "T23": {
+      "request": "申请",
+      "business day": "工作日"
+    },
+    "T24": {
+      "reviewers": "审查者"
+    }
+  }
+}
